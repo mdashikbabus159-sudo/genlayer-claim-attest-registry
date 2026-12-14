@@ -1,0 +1,6 @@
+# Builder contribution 2 progress
+- Started 2026-12-14. Concept: ClaimAttestRegistry — bonded claim attestation with challenge lifecycle, AI jury over fetched evidence, one appeal, expiry finalization, reputation stats. Distinct from GrantMilestoneJudge escrow.
+- Deployed Studionet contract 0x55F2374b3aB7C7f30b20A6f1bde0FFb271F8C152, deploy tx 0x8f1b6f736dacbac7c797575ea6a7d9cab8c5b5694f72f8a6c2a06267088bb8b6. Schema verified, get_stats works.
+- Fixed get_reputation arg encoding (str -> Address) and redeployed final contract 0x7890BA8E8f3a77bBCA8B80fAdCbD89130f672ff3, deploy tx 0xad7c23783b6a4ff4f7c571b429c16896b1350dd2227c7e5ae8a49460ed055907.
+- Live test PASS on final contract: register 0xfd95849064707b4f43984011ad170695aa8ca9e25896d704cfd13c628626cc26, challenge 0xe8569e8d619678467d2b72f0541f45053afbc4f392f676e9bb8a4ba39a723082, resolve SUPPORTED conf 4 0x1b545a54deb4fd3a28e19ca649ee8ca1c12afec3a7e87a9b9fa1948561dac85d, appeal upheld SUPPORTED/FINAL 0x05f49e8721117be1c05509941f7a342fa2277bb82754973777c47c86c216eff5, expiry ATTESTED 0x9dcb1c0b595a6e33c2acabd899f54d157f5e0577dd210900a5b860835de0995b. Stats total_claims=2 challenged=1 final=1 attested=1. Reputation views verified.
+- Static tests 4/4 PASS. submission.txt description 967 chars.
